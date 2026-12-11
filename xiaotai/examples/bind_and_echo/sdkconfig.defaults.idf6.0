@@ -1,0 +1,1 @@
+# ESP-IDF 6.0: chip-specific settings are in sdkconfig.defaults.idf6.0.<chip>.

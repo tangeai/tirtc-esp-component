@@ -1,0 +1,4 @@
+dependencies:
+  tangeai/tirtc:
+    version: "*"
+    override_path: "../../../"

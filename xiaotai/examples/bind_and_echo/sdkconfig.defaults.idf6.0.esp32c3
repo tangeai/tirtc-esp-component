@@ -1,0 +1,2 @@
+# The ESP-IDF 6.0 library for ESP32-C3 is built with newlib.
+CONFIG_LIBC_NEWLIB=y

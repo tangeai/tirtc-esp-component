@@ -1,0 +1,6 @@
+# ESP-IDF 5.5: every library is built with newlib, and the S3, P4 and C3
+# libraries use ESP-IDF's Mbed TLS for DES and SHA (later ESP-IDF versions
+# removed DES; their libraries carry their own crypto).
+CONFIG_LIBC_NEWLIB=y
+CONFIG_MBEDTLS_DES_C=y
+CONFIG_MBEDTLS_HARDWARE_SHA=y

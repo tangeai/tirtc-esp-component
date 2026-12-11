@@ -1,0 +1,6 @@
+# Compile check only: placeholder values so every code path is built and linked
+# (with empty credentials app_main returns early and the compiler drops TiRTC).
+#   idf.py -DSDKCONFIG_DEFAULTS="sdkconfig.defaults;sdkconfig.ci" set-target <chip> build
+CONFIG_EXAMPLE_WIFI_SSID="ci-network"
+CONFIG_EXAMPLE_TIRTC_DEVICE_ID="ci-device"
+CONFIG_EXAMPLE_TIRTC_DEVICE_SECRET="ci-secret"

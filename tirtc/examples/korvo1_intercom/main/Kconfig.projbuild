@@ -1,0 +1,80 @@
+menu "TiRTC intercom example"
+
+    config EXAMPLE_WIFI_SSID
+        string "Wi-Fi network (SSID)"
+        default ""
+
+    config EXAMPLE_WIFI_PASSWORD
+        string "Wi-Fi password"
+        default ""
+        help
+            Empty for an open network.
+
+    config EXAMPLE_TIRTC_DEVICE_ID
+        string "Device ID"
+        default ""
+        help
+            The ID this device registers under: the device's TiRTC license.
+
+    config EXAMPLE_TIRTC_DEVICE_SECRET
+        string "Device secret key"
+        default ""
+        help
+            The secret key issued with the device ID. It ends up in sdkconfig
+            and in the firmware image: do not commit sdkconfig, and in a product
+            keep the key in a protected partition, not in the build.
+
+    config EXAMPLE_TIRTC_SERVICE_ENDPOINT
+        string "Service endpoint"
+        default ""
+        help
+            Empty: the SDK's built-in endpoint. The ESP32 packages accept
+            http:// addresses only.
+
+    config EXAMPLE_TIRTC_PEER_ID
+        string "Device to call"
+        default ""
+        help
+            Empty: wait for calls. Set: call this device ID at start, and again
+            after each call ends.
+
+    config EXAMPLE_TIRTC_PEER_TOKEN
+        string "Connection token for the call"
+        default ""
+        help
+            Used only with "Device to call". A one-time token that allows this device to connect to the peer,
+            issued by your server. After the first successful connection the
+            SDK reuses the peer's cached connection parameters until they expire.
+
+    config EXAMPLE_AUDIO_STREAM_ID
+        int "Audio stream ID"
+        range 0 15
+        default 10
+        help
+            The stream this device sends its audio on, and the peer stream it
+            subscribes to. Both sides of a call use the same ID.
+
+    config EXAMPLE_SPEAKER_ATTENUATION_DB
+        int "Speaker attenuation (dB)"
+        range 0 60
+        default 10
+
+    config EXAMPLE_MIC_GAIN_DB
+        int "Microphone gain (dB)"
+        range 0 36
+        default 24
+
+    config EXAMPLE_ECHO_DUCKING
+        bool "Lower the microphone while the speakers play"
+        default y
+        help
+            A simple half-duplex measure against echo, using the codec's
+            loopback of the speaker signal. Turn it off when the board is used
+            with headphones or an external echo canceller.
+
+    config EXAMPLE_TIRTC_LOG_LEVEL
+        int "TiRTC log level (1 error ... 5 verbose)"
+        range 1 5
+        default 2
+
+endmenu

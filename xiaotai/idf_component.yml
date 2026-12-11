@@ -1,0 +1,35 @@
+version: "0.1.0"
+description: "XiaoTai: device identity through a 6-digit code in the XiaoTai mini program, and the platform connection"
+url: "https://github.com/tangeai/tirtc-esp-component"
+repository: "https://github.com/tangeai/tirtc-esp-component.git"
+repository_info:
+  path: "xiaotai"
+documentation: "https://github.com/tangeai/tirtc-esp-component/blob/main/xiaotai/README.md"
+issues: "https://github.com/tangeai/tirtc-esp-component/issues"
+license: "MIT"
+tags:
+  - xiaotai
+  - iot
+  - provisioning
+  - mqtt
+  - tirtc
+dependencies:
+  idf: ">=5.5"
+  # Part of ESP-IDF up to 5.5, separate components from 6.0 on.
+  espressif/mqtt:
+    version: "^1.1.0"
+    rules:
+      - if: "idf_version >=6.0"
+  espressif/cjson:
+    version: "^1.7.19"
+    rules:
+      - if: "idf_version >=6.0"
+files:
+  exclude:
+    - "**/build/**"
+    - "**/build-*/**"
+    - "**/sdkconfig-*"
+    - "**/managed_components/**"
+    - "**/sdkconfig"
+    - "**/sdkconfig.old"
+    - "**/dependencies.lock"

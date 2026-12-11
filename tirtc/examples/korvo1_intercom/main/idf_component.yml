@@ -1,0 +1,9 @@
+dependencies:
+  idf: ">=6.1"
+  # override_path builds the component from this repository; from the registry
+  # it is just
+  #   tangeai/tirtc: "^2.6.3"
+  tangeai/tirtc:
+    version: "*"
+    override_path: "../../../"
+  espressif/esp_codec_dev: "~1.6.2"

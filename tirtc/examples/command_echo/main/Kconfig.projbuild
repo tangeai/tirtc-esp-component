@@ -1,0 +1,39 @@
+menu "TiRTC command echo example"
+
+    config EXAMPLE_WIFI_SSID
+        string "Wi-Fi network (SSID)"
+        default ""
+
+    config EXAMPLE_WIFI_PASSWORD
+        string "Wi-Fi password"
+        default ""
+        help
+            Empty for an open network.
+
+    config EXAMPLE_TIRTC_DEVICE_ID
+        string "Device ID"
+        default ""
+        help
+            The ID this device registers under: the device's TiRTC license.
+
+    config EXAMPLE_TIRTC_DEVICE_SECRET
+        string "Device secret key"
+        default ""
+        help
+            The secret key issued with the device ID. It ends up in sdkconfig
+            and in the firmware image: do not commit sdkconfig, and in a product
+            keep the key in a protected partition, not in the build.
+
+    config EXAMPLE_TIRTC_SERVICE_ENDPOINT
+        string "Service endpoint"
+        default ""
+        help
+            Empty: the SDK's built-in endpoint. The ESP32 packages accept
+            http:// addresses only.
+
+    config EXAMPLE_TIRTC_LOG_LEVEL
+        int "TiRTC log level (1 error ... 5 verbose)"
+        range 1 5
+        default 2
+
+endmenu

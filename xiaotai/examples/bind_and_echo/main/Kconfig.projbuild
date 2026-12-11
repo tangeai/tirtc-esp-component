@@ -1,0 +1,25 @@
+menu "XiaoTai bind and echo example"
+
+    config EXAMPLE_WIFI_SSID
+        string "Wi-Fi network (SSID)"
+        default ""
+
+    config EXAMPLE_WIFI_PASSWORD
+        string "Wi-Fi password"
+        default ""
+        help
+            Empty for an open network.
+
+    config EXAMPLE_FORGET_IDENTITY
+        bool "Forget the stored identity at boot"
+        default n
+        help
+            For trying the binding again: the board erases its identity and
+            shows a new code. Remove the device in the mini program first.
+
+    config EXAMPLE_TIRTC_LOG_LEVEL
+        int "TiRTC log level (1 error ... 5 verbose)"
+        range 1 5
+        default 2
+
+endmenu

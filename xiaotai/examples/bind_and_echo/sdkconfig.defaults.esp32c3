@@ -1,0 +1,7 @@
+# ESP32-C3: no PSRAM, 400 KB of internal memory. The device goes online, but
+# TiRTC 2.6.3 needs about 80 KB of heap to set up a connection, which a C3
+# usually does not have.
+#
+# picolibc on ESP-IDF 6.1; the 6.0 and 5.5 libraries are built with newlib
+# (sdkconfig.defaults.idf6.0.esp32c3, sdkconfig.defaults.idf5.5).
+CONFIG_LIBC_PICOLIBC=y

@@ -1,0 +1,18 @@
+dependencies:
+  idf: ">=5.5.5"
+  # override_path builds the components from this repository; from the registry
+  # they are
+  #   tangeai/xiaotai: "^0.1.0"
+  #   tangeai/tirtc: "^2.6.3"
+  tangeai/xiaotai:
+    version: "*"
+    override_path: "../../../"
+  tangeai/tirtc:
+    version: "*"
+    override_path: "../../../../tirtc"
+  # ESP32-P4 has no radio of its own: its Wi-Fi is an ESP32-C6 on the board,
+  # reached over SDIO. esp_wifi_remote makes the usual esp_wifi calls work.
+  espressif/esp_wifi_remote:
+    version: "~1.6.5"
+    rules:
+      - if: "target in [esp32p4]"

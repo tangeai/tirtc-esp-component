@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.a binary
+*.tgz binary
+# Official TiRTC headers: kept byte for byte, their SHA-256 is checked at build time
+tirtc/include/tirtc/*.h -text

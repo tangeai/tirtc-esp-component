@@ -1,0 +1,41 @@
+menu "XiaoTai"
+
+    config XIAOTAI_DISCOVERY_URL
+        string "Service discovery address"
+        default "http://ep-open.tangeopen.com/services"
+        help
+            Where the device looks up the XiaoTai services. The pre-release
+            platform, for testing: http://ep-open.tangeopen.com/pre/services
+
+    config XIAOTAI_NTP_SERVER
+        string "NTP server"
+        default "ntp.aliyun.com"
+        help
+            Used only when nothing else has started SNTP. With
+            LWIP_SNTP_MAX_SERVERS of 2 or more, pool.ntp.org is the second.
+
+    config XIAOTAI_NVS_NAMESPACE
+        string "NVS namespace of the identity"
+        default "xiaotai"
+
+    config XIAOTAI_MESSAGE_MAX
+        int "Largest platform message (bytes)"
+        range 1024 65536
+        default 4096
+        help
+            Longer messages are dropped (and logged).
+
+    config XIAOTAI_TASK_STACK_SIZE
+        int "Stack of the XiaoTai task (bytes)"
+        range 6144 32768
+        default 8192
+        help
+            The task makes the HTTP requests and calls the event callback.
+            Raise it for https:// service addresses or a heavy callback.
+
+    config XIAOTAI_TASK_PRIORITY
+        int "Priority of the XiaoTai task"
+        range 1 20
+        default 5
+
+endmenu

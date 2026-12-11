@@ -1,0 +1,8 @@
+# ESP32-S3 with PSRAM. The default is quad PSRAM; modules with octal PSRAM
+# (names ending R8, such as N16R8) also need CONFIG_SPIRAM_MODE_OCT=y.
+CONFIG_SPIRAM=y
+
+# picolibc (ESP-IDF 6.x; sdkconfig.defaults.idf5.5 switches 5.5 to newlib),
+# and atomics that also work on data in PSRAM
+CONFIG_LIBC_PICOLIBC=y
+CONFIG_STDATOMIC_S32C1I_SPIRAM_WORKAROUND=y

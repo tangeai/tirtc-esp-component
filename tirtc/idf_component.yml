@@ -1,0 +1,35 @@
+version: "2.6.3"
+description: "TiRTC: real-time audio, video and messaging between devices and apps (prebuilt SDK)"
+url: "https://github.com/tangeai/tirtc-esp-component"
+repository: "https://github.com/tangeai/tirtc-esp-component.git"
+repository_info:
+  path: "tirtc"
+documentation: "https://github.com/tangeai/tirtc-esp-component/blob/main/tirtc/README.md"
+issues: "https://github.com/tangeai/tirtc-esp-component/issues"
+# The wrapper is Apache-2.0, the examples Unlicense OR CC0-1.0, the prebuilt
+# libraries are free to use and to ship in device firmware: see LICENSE.
+targets:
+  - esp32s31
+  - esp32s3
+  - esp32p4
+  - esp32c6
+  - esp32c3
+tags:
+  - rtc
+  - p2p
+  - audio
+  - video
+  - intercom
+  - voip
+dependencies:
+  idf: ">=5.5.5,<6.2"
+files:
+  exclude:
+    - "test_apps/**"
+    - "**/build/**"
+    - "**/build-*/**"
+    - "**/sdkconfig-*"
+    - "**/managed_components/**"
+    - "**/sdkconfig"
+    - "**/sdkconfig.old"
+    - "**/dependencies.lock"

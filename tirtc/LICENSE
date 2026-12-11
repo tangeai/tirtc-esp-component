@@ -1,0 +1,45 @@
+TiRTC ESP-IDF component: license terms
+
+This component holds two kinds of material, under different terms.
+
+1. The wrapper
+
+   CMakeLists.txt, cmake/, src/, Kconfig, packages.json, contracts/,
+   test_apps/ and the README files are licensed under the Apache License,
+   Version 2.0; the text is in licenses/APACHE-2.0.txt.
+
+   The examples in examples/ are released under "Unlicense OR CC0-1.0", as
+   the ESP-IDF examples are: copy them into your own products freely.
+
+2. The TiRTC SDK
+
+   The prebuilt libraries lib/<line>/<chip>/libTiRTC.a and the headers
+   include/tirtc/*.h, as published by the TiRTC vendor.
+
+   Copyright (c) 2026 探鸽智能. All rights reserved.
+
+   Free of charge, you may:
+   - use the libraries and headers to build software for your devices;
+   - distribute the libraries, unmodified, as part of device firmware built
+     with them;
+   - pass on this component as a whole and unmodified (for example, by
+     mirroring the published component package).
+
+   You may not:
+   - distribute the libraries or headers on their own, outside of such
+     firmware or of this component;
+   - modify, decompile, disassemble or otherwise reverse engineer the
+     libraries, except to the extent the applicable law expressly allows it
+     regardless of this restriction.
+
+   Connecting to the TiRTC service needs a device ID and a secret key issued
+   by the TiRTC platform; use of the service is governed by its own terms.
+
+   THE LIBRARIES AND HEADERS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
+   NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR
+   OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+   ARISING FROM, OUT OF OR IN CONNECTION WITH THE LIBRARIES OR THEIR USE.
+
+Third-party software inside the TiRTC libraries: see THIRD_PARTY.md.

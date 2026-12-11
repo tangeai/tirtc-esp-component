@@ -1,0 +1,7 @@
+# Compile check only: placeholder values so every code path is built and linked
+# (with empty credentials app_main returns early and the compiler drops the rest).
+#   idf.py -DSDKCONFIG_DEFAULTS="sdkconfig.defaults;sdkconfig.ci" --preview set-target esp32s31 build
+CONFIG_EXAMPLE_WIFI_SSID="ci-network"
+CONFIG_EXAMPLE_TIRTC_DEVICE_ID="ci-device"
+CONFIG_EXAMPLE_TIRTC_DEVICE_SECRET="ci-secret"
+CONFIG_EXAMPLE_TIRTC_PEER_ID="ci-peer"
