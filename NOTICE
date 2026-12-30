@@ -1,9 +1,9 @@
 TiRTC for ESP-IDF Component Repository
 Copyright 2026 Shenzhen Tange AI Technology Co., Ltd. (Tange AI)
 
-This repository as a whole is licensed under the Apache License, Version 2.0
-(see the root LICENSE file), except where subdirectory components provide
-their own license files.
+This repository as a whole is licensed under the MIT License (see the root
+LICENSE file), except where subdirectory components provide their own
+license files.
 
 Subdirectory Component Licenses:
 - tirtc/ (see tirtc/LICENSE): The ESP-IDF component wrapper (CMakeLists.txt,

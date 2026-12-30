@@ -76,4 +76,4 @@ This writes `dist/tirtc_2.6.3.tgz` with the libraries, the example and the licen
 
 - `tirtc/`: the CMake scripts and C sources are Apache-2.0, the examples Unlicense OR CC0-1.0. The prebuilt TiRTC libraries and headers are free to use and to ship, unmodified, in the firmware of your devices. See [tirtc/LICENSE](tirtc/LICENSE).
 - `xiaotai/`: MIT, see [xiaotai/LICENSE](xiaotai/LICENSE).
-- `tools/`: Apache-2.0.
+- `tools/`: MIT.

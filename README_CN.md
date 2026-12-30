@@ -76,4 +76,4 @@ compote component pack --name tirtc --version 2.6.3 --dest-dir ../dist
 
 - `tirtc/`：CMake 脚本和 C 源码用 Apache-2.0，示例用 Unlicense 或 CC0-1.0。预编译的 TiRTC 库和头文件免费使用，可以不加修改地编进你的设备固件里分发。见 [tirtc/LICENSE](tirtc/LICENSE)。
 - `xiaotai/`：MIT，见 [xiaotai/LICENSE](xiaotai/LICENSE)。
-- `tools/`：Apache-2.0。
+- `tools/`：MIT。
